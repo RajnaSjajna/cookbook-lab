@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Food Item</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+  <!-- Uključi navigaciju ako imaš partial -->
+  <%- include('../partials/_navbar.ejs') %>
+
+  <h1>Edit <%= food.name %></h1>
+
+  <form action="/users/<%= user._id %>/foods/<%= food._id %>?_method=PUT" method="POST">
+    <label for="name">Food Name:</label>
+    <input 
+      type="text" 
+      id="name" 
+      name="name" 
+      value="<%= food.name %>" 
+      required 
+    />
+    <a href="/users/<%= user._id %>/foods">edit</a>
+   
+
+    <!-- Ovde možeš dodati još inputa ako schema ima više polja --

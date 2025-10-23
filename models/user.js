@@ -1,16 +1,26 @@
 const mongoose = require('mongoose');
 
-const userSchema = mongoose.Schema({
-  username: {
-    type: String,
-    required: true,
-  },
-  password: {
+// Define embedded Food schema
+const foodSchema = new mongoose.Schema({
+  name: {
     type: String,
     required: true,
   },
 });
 
-const User = mongoose.model('User', userSchema);
+// Define User schema with embedded pantry (array of foods)
+const userSchema = new mongoose.Schema({
+  username: {
+    type: String,
+    required: true,
+    unique: true,
+  },
+  password: {
+    type: String,
+    required: true,
+  },
+  pantry: [foodSchema], // embedded array of food items
+});
 
+const User = mongoose.model('User', userSchema);
 module.exports = User;

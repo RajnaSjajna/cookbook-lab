@@ -1,0 +1,126 @@
+/* Osnovni reset i font */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #50138d;
+  margin: 0;
+  padding: 0 20px;
+}
+
+/* Navbar */
+nav {
+  background-color: #4CAF50;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+nav a {
+  color: rgb(40, 114, 79);
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Naslovi */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Lista hrane */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #2f8fcb;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(194, 8, 8, 0.1);
+}
+
+li a {
+  margin-right: 10px;
+}
+
+/* Forme */
+form {
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Dugmad */
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Linkovi ispod forme */
+a {
+  text-decoration: none;
+  color: #378b3a;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+body {
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #333;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Food Item</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+<%- include('../partials/_navbar.ejs') %>
+
+  <h1>Add New Food Item</h1>
+  <form action="/users/<%= user._id %>/foods" method="POST">
+    <label for="name">Food Name:</label>
+    <input type="text" id="name" name="name" required>
+    <button type="submit">Add Item</button>
+  </form>
+
+  <a href="/users/<%= user._id %>/foods">Back to Pantry</a>
+</body>
+</html>
+
